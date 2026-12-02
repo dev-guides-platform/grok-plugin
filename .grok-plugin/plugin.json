@@ -1,0 +1,20 @@
+{
+  "name": "devguides",
+  "version": "1.0.0",
+  "description": "Search published technical field guides, author and revise private Markdown drafts in DevGuides Studio, upload diagrams and animations, query Studio analytics and discussions, and publish reviewed revisions.",
+  "author": {
+    "name": "WellSpun LLC",
+    "email": "support@devguides.com",
+    "url": "https://www.devguides.com"
+  },
+  "homepage": "https://www.devguides.com/docs/connect",
+  "repository": "https://github.com/dev-guides-platform/grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "devguides",
+    "devguides studio",
+    "devguides mcp",
+    "devguides.com"
+  ],
+  "logo": "assets/logo.svg"
+}

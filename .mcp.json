@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devguides": {
+      "type": "http",
+      "url": "https://www.devguides.com/api/mcp"
+    }
+  }
+}
