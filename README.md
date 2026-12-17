@@ -25,7 +25,7 @@ On first connection, Grok opens the DevGuides OAuth 2.1 consent screen in your b
 
 ---
 
-## MCP Tools & OAuth Scopes (17 Author Tools)
+## MCP Tools & OAuth Scopes (18 Author Tools)
 
 Every tool carries MCP safety annotations (`title`, `readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`) so Grok distinguishes read-only lookups from Studio writes and live publication:
 
@@ -34,7 +34,7 @@ Every tool carries MCP safety annotations (`title`, `readOnlyHint`, `destructive
 | `guides:read` | `search_guides`, `read_guide`, `public_stats` | Search published guides by topic/keyword, read exact stored GitHub Flavored Markdown with canonical URLs, and inspect catalog counts. |
 | `drafts:read` | `list_drafts`, `read_draft` | List and read your private unpublished Studio drafts and `editUrl` review links. |
 | `drafts:write` | `create_draft`, `update_draft` | Create and update private Studio drafts with UUID `idempotencyKey` and `expectedRevision` optimistic concurrency protection. |
-| `media:upload` | `begin_media_upload`, `finish_media_upload` | Upload static images (PNG/JPEG/WebP ≤ 3 MiB) and short animations (MP4/WebM ≤ 10 MiB) for covers and inline diagrams. |
+| `media:upload` | `begin_media_upload`, `finish_media_upload`, `import_media_from_url` | Upload static images (PNG/JPEG/WebP ≤ 3 MiB) and short animations (MP4/WebM ≤ 10 MiB), or import directly from a public HTTPS URL. |
 | `guides:publish` | `publish_draft` | Publish an explicitly approved draft revision to a live canonical URL. |
 | `revisions:read` | `list_guide_revisions`, `read_guide_revision` | Inspect pending private working copies of already-published guides. |
 | `revisions:write` | `save_guide_revision` | Save edits to a published guide's private working copy without modifying the live page. |
